@@ -41,10 +41,11 @@
     .crest b { display: grid; place-items: center; width: 82%; height: 82%; border-radius: 50%; background: var(--club); font-size: 1.1rem; }
     .crest.small { width: 20px; height: 20px; margin: 0; }
     .crest.small b { font-size: 0; }
-    .side select { appearance: none; width: 100%; padding: 2px 0; border: 0; background: transparent; text-align: center; text-align-last: center; text-overflow: ellipsis; font-size: clamp(0.95rem, 3.6vw, 1.2rem); font-weight: 700; }
+    /* I want this to read as a dropdown, so it gets a box and an arrow */
+    .side select { appearance: none; width: 100%; padding: 9px 22px 9px 6px; border: 1px solid rgb(255 255 255 / 0.3); border-radius: 12px; background: rgb(255 255 255 / 0.08) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='white' stroke-width='2'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 7px center; text-align: center; text-align-last: center; text-overflow: ellipsis; font-size: clamp(0.8rem, 3.3vw, 1.1rem); font-weight: 700; }
     .side option { color: #000; font: 16px system-ui, sans-serif; }
-    .side small { display: block; color: var(--muted); font-size: 0.75rem; }
-    #score { align-self: center; font-size: clamp(2.8rem, 12vw, 4.8rem); font-weight: 800; font-stretch: 85%; line-height: 1; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .side small { display: block; margin-top: 4px; color: var(--muted); font-size: 0.75rem; }
+    #score { align-self: center; font-size: clamp(2.2rem, 9vw, 4.8rem); font-weight: 800; font-stretch: 85%; line-height: 1; white-space: nowrap; font-variant-numeric: tabular-nums; }
     .swap { display: block; margin: 14px auto 0; padding: 5px 16px; background: transparent; border: 1px solid var(--edge); border-radius: 99px; color: var(--muted); font-size: 0.8rem; }
 
     #result { transition: opacity 0.2s; }
@@ -72,6 +73,7 @@
     details p, details li { color: var(--muted); }
     footer.wrap { padding-top: 22px; padding-bottom: 32px; text-align: center; color: var(--muted); font-size: 0.8rem; }
     footer a { color: inherit; }
+    @media (max-width: 380px) { .match { padding-left: 10px; padding-right: 10px; } .side select { font-size: 0.74rem; } }
     @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
   </style>
 </head>
